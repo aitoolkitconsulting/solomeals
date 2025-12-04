@@ -1,0 +1,7 @@
+{
+  "name": "Easy Solo Meals+",
+  "description": "A personalized, kosher meal-suggestion assistant designed for simplicity and ease.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

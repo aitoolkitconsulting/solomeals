@@ -1,0 +1,15 @@
+{
+  "short_name": "Easy Meals",
+  "name": "Easy Solo Meals+",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#fb7185",
+  "background_color": "#fafaf9"
+}
